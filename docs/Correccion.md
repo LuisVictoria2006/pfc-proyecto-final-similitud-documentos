@@ -468,14 +468,14 @@ Las pruebas son de ScalaTest y se ejecutan con `./gradlew test`. Hay dos grupos:
 
 - **Las del material:** `SimilitudTest.scala` (12) y `SimilitudParTest.scala` (5),
   con los valores de los ejemplos del enunciado.
-- **Las propias:** `MisPruebasTest.scala`, en el mismo paquete `proyecto`, con
-  **cinco o más casos por cada función**, distintos de los del material. Cubren
-  casos límite, valores calculados a mano y propiedades de este informe, la 
-  cota de la propiedad 1, la igualdad `detectarDirecto` = `detectarConIndice`
-  para $\tau > 0$ y la igualdad de cada versión paralela con su secuencial 
-  para varios valores de `corte`. También se usa `corpusConCopias`, la copia 
-  de un documento con una fraccion alta de palabras iguales debe quedar de 
-  primera en el ranking.
+- **Las propias:** `MisPruebasTest.scala` (66 pruebas secuencial) y
+  `MisPruebasParTest.scala` (34 de la paralela) en el paquete `proyecto`, distintos de los del
+  material. Cubren casos lmite, valores calculados a mano y propiedades de 
+  este informe, la cota de la propiedad 1, la igualdad 
+  `detectarDirecto` = `detectarConIndice` para $\tau > 0$ y la igualdad de cada 
+  versión paralela con su secuencial para varios valores de `corte`. También 
+  se usa `corpusConCopias`, la copia de un documento con una fraccion alta
+  de palabras iguales debe quedar de primera en el ranking.
 
 ## 16. Resumen
 
